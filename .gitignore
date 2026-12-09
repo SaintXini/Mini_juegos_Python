@@ -1,0 +1,43 @@
+# Entornos virtuales
+.venv/
+venv/
+env/
+ENV/
+
+# Archivos compilados de Python y caché
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Variables de entorno y secretos (¡Muy importante en Flask!)
+.env
+.env.local
+.flaskenv
+*.pem
+*.key
+
+# Bases de datos locales (ej. SQLite)
+*.db
+*.sqlite
+*.sqlite3
+
+# Carpeta de instancia de Flask (configuraciones locales y bases de datos)
+instance/
+
+# Archivos de caché de herramientas y pruebas
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.mypy_cache/
+
+# Archivos de IDEs y editores de código
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos del sistema operativo
+.DS_Store
+Thumbs.db
